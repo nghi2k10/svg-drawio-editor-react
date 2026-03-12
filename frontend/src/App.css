@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+section {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: background 0.3s;
+}
+
+.dark-mode section {
+    background: #1e1e1e;
+    border-color: #333;
+}
+
+iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    border-radius: 5px;
+}
+
+.buttons button,
+.button-group button {
+    background-color: #0078d7;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.buttons button:hover,
+.button-group button:hover {
+    background-color: #005fa3;
+}
+
+.buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.button-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+select, input[type=text] {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    width: 200px;
+}
+
+#svgViewer {
+    width: 100%;
+    min-height: 300px;
+    border: 1px solid #ddd;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.dark-mode #svgViewer {
+    background: #2c2c2c;
+    border-color: #444;
+}
+
+#status {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #0078d7;
+}
+
+.dark-mode #status {
+    color: #80bfff;
+}
+
+h2 {
+    font-size: 1.6em;
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+
+.toggle-dark-mode {
+    background-color: #343a40;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.toggle-dark-mode:hover {
+    background-color: #23272b;
+}
+
+@media (max-width: 768px) {
+    iframe {
+        height: 300px;
+    }
+
+    .button-group,
+    .buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
